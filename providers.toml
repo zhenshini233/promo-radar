@@ -3725,3 +3725,10 @@ urls = [
 ]
 notes = "auto-enrolled from modelsdev 2026-11-23"
 
+[[provider]]
+name = "Token Harbor"
+urls = [
+    { label = "home", url = "https://tokenharbor.ai/docs" },
+]
+notes = "auto-enrolled from modelsdev 2026-12-03"
+
