@@ -3732,3 +3732,10 @@ urls = [
 ]
 notes = "auto-enrolled from modelsdev 2026-12-03"
 
+[[provider]]
+name = "SubQ"
+urls = [
+    { label = "docs", url = "https://docs.subq.ai/" },
+]
+notes = "auto-enrolled from modelsdev 2026-12-05"
+
