@@ -3739,3 +3739,10 @@ urls = [
 ]
 notes = "auto-enrolled from modelsdev 2026-12-05"
 
+[[provider]]
+name = "SayGM"
+urls = [
+    { label = "home", url = "https://saygm.com" },
+]
+notes = "auto-enrolled from modelsdev 2026-12-08"
+
