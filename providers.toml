@@ -3746,3 +3746,10 @@ urls = [
 ]
 notes = "auto-enrolled from modelsdev 2026-12-08"
 
+[[provider]]
+name = "translatormax.com"
+urls = [
+    { label = "home", url = "https://translatormax.com" },
+]
+notes = "auto-enrolled from aicredits 2026-12-17"
+
