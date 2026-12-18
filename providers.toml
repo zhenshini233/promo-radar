@@ -3753,3 +3753,59 @@ urls = [
 ]
 notes = "auto-enrolled from aicredits 2026-12-17"
 
+[[provider]]
+name = "99nights.net"
+urls = [
+    { label = "home", url = "https://99nights.net" },
+]
+notes = "auto-enrolled from aicredits 2026-12-18"
+
+[[provider]]
+name = "arrowsgame.app"
+urls = [
+    { label = "home", url = "https://arrowsgame.app" },
+]
+notes = "auto-enrolled from aicredits 2026-12-18"
+
+[[provider]]
+name = "autofigure.org"
+urls = [
+    { label = "home", url = "https://autofigure.org" },
+]
+notes = "auto-enrolled from aicredits 2026-12-18"
+
+[[provider]]
+name = "openmaic.chat"
+urls = [
+    { label = "home", url = "https://openmaic.chat" },
+]
+notes = "auto-enrolled from aicredits 2026-12-18"
+
+[[provider]]
+name = "paper-banana.org"
+urls = [
+    { label = "home", url = "https://paper-banana.org" },
+]
+notes = "auto-enrolled from aicredits 2026-12-18"
+
+[[provider]]
+name = "paperclaw.org"
+urls = [
+    { label = "home", url = "https://paperclaw.org" },
+]
+notes = "auto-enrolled from aicredits 2026-12-18"
+
+[[provider]]
+name = "paperorchestra.org"
+urls = [
+    { label = "home", url = "https://paperorchestra.org" },
+]
+notes = "auto-enrolled from aicredits 2026-12-18"
+
+[[provider]]
+name = "squarefacegenerator.app"
+urls = [
+    { label = "home", url = "https://squarefacegenerator.app" },
+]
+notes = "auto-enrolled from aicredits 2026-12-18"
+
