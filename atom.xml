@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>promo-radar: 免费资源雷达</title>
+  <id>urn:promo-radar:feed</id>
+  <updated>2026-12-19T08:31:50Z</updated>
+  <entry>
+    <id>urn:promo-radar:offer:386c0e62beab17d0</id>
+    <title>Underpass: Mesh VPN that connects all your computers and servers in one private network, wi</title>
+    <link href="https://getunderpass.com/" />
+    <updated>2026-12-19T08:31:49Z</updated>
+    <summary>[cdn] Underpass free_tier — [Tunneling, WebRTC, Web Socket Servers and Other Routers] Mesh VPN that connects all your computers and servers in one private network, with direct encrypted connections, remote control and AI agents that fix machines after you approve. Free plan for up to 6 users and 100 devices, with every feature included and commercial use allowed.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:e6c300e93807e2f4</id>
+    <title>[OpenRouter] 新增免费模型供应商: prime-intellect（1 个 :free 模型）</title>
+    <link href="https://openrouter.ai/prime-intellect" />
+    <updated>2026-12-19T08:31:48Z</updated>
+    <summary>[ai_api] prime-intellect credits — prime-intellect 在 OpenRouter 上有 1 个 :free 模型（共 2 个模型），可 0 成本调用。新供应商挂免费模型通常在拉新，值得查看其官网注册活动。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:65bc6a9267e5f04a</id>
+    <title>[free-llm-apis] 供应商清单新增: CLōD（3 个免费模型）</title>
+    <link href="https://github.com/mnfst/awesome-free-llm-apis" />
+    <updated>2026-12-19T08:31:48Z</updated>
+    <summary>[ai_api] CLōD credits — awesome-free-llm-apis 清单（inference_provider）新增 CLōD，标注 3 个免费模型。建议进官网确认注册活动并收编 watchlist。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:1554542dcacae85a</id>
+    <title>OrcaRouter — free credits</title>
+    <link href="https://orcarouter.ai" />
+    <updated>2026-12-19T08:31:48Z</updated>
+    <summary>[ai_api] OrcaRouter credits — ion: color .15s .landing-root .hero-link:hover color: var(--l-blue) / Risk-reducer microcopy directly under the CTA row (free credits / no card / fast setup). Quiet by design — it reassures without competing with the primary button. / / The hero's "Buying for a…</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:0d16eea15ff37c76</id>
+    <title>Carimagery: Car, van, truck and motorcycle images on a transparent background by make, model</title>
+    <link href="https://carimageryapi.com" />
+    <updated>2026-12-19T08:31:48Z</updated>
+    <summary>[devtool] Carimagery free_tier — [APIs, Data, and ML] Car, van, truck and motorcycle images on a transparent background by make, model, year and color, as WebP or PNG. The free tier includes 100 images per month, no credit card required.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:b6447513360aec9d</id>
+    <title>Hollowbeat: Monitor cron jobs, automations, and scheduled tasks for missed, late, and failed</title>
+    <link href="https://hollowbeat.com" />
+    <updated>2026-12-19T08:31:48Z</updated>
+    <summary>[devtool] Hollowbeat free_tier — [Monitoring] Monitor cron jobs, automations, and scheduled tasks for missed, late, and failed runs. Free tier: 3 watches and email alerts, no credit card required.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:185d4c72c42ab768</id>
+    <title>[litellm] 价格大降 94%: crusoe/openai/gpt-oss-120b（crusoe）</title>
+    <link href="https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json" />
+    <updated>2026-12-18T08:45:15Z</updated>
+    <summary>[ai_api] crusoe credits — crusoe/openai/gpt-oss-120b 输入价 8.00e-07 → 5.00e-08 $/token（降 94%）。大幅降价常伴随官方促销或竞争拉新。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:40f0d62fe40901b6</id>
+    <title>Arrows Game</title>
+    <link href="https://arrowsgame.app/" />
+    <updated>2026-12-19T08:31:45Z</updated>
+    <summary>[ai_api]  credits — A free logic game that starts instantly with no account: clear crowded boards of arrows by sending each one out in the right sequence. Picture-shaped levels, daily challenges with rewards, keyboard and touch controls, and a reduced-motion setting make it easy to pick up on a phone or laptop and hard</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:857e07df8baa91f4</id>
+    <title>99 Nights in the Forest Guide</title>
+    <link href="https://99nights.net/" />
+    <updated>2026-12-19T08:31:45Z</updated>
+    <summary>[ai_api]  credits — An independent fan site that keeps track of everything in 99 Nights in the Forest: which codes still work, how each update changed the game (Halloween hedge maze, Vampire class, bat cave, daily quests), which class to pick and how to keep the campfire area safe at night. Available in English, Chines</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:3a567380b9b89f6d</id>
+    <title>PaperBanana</title>
+    <link href="https://paper-banana.org/" />
+    <updated>2026-12-19T08:31:45Z</updated>
+    <summary>[ai_api]  credits — An AI academic illustration generator based on the open-source PaperBanana paper (arXiv 2601.23265) and GitHub code. Describe the figure in plain language or paste paper text, pick a style and aspect ratio, and download the result. paper-banana.org is an independent platform.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:6a744f0a1c15b7cf</id>
+    <title>AutoFigure</title>
+    <link href="https://autofigure.org/" />
+    <updated>2026-12-19T08:31:45Z</updated>
+    <summary>[ai_api]  credits — An independent scientific figure tool built on the open-source AutoFigure-Edit project: paste method text, optionally add a style reference, and download an editable SVG or PPTX diagram. It also turns existing PNG figures into editable layers and offers free research diagram templates.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:043390c3e11eab0b</id>
+    <title>PaperClaw</title>
+    <link href="https://paperclaw.org/" />
+    <updated>2026-12-19T08:31:45Z</updated>
+    <summary>[ai_api]  credits — PaperClaw is an independent AI scientific figure maker. Describe a figure or upload a draft, then review and fix labels and values before export; the editing and SVG tools let you correct wording or numbers without starting over.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:5b0c2e0a35f818d4</id>
+    <title>Square Face Generator</title>
+    <link href="https://squarefacegenerator.app/" />
+    <updated>2026-12-19T08:31:45Z</updated>
+    <summary>[ai_api]  credits — A free online avatar maker for cute square face icons. Build your character from 12 categories of parts, tweak colors with a picker, and download a ready-to-use profile picture for Discord, X, TikTok or a forum signature. Seasonal community galleries (Halloween, Lunar New Year) give ideas, and the s</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:aca944b668029f69</id>
+    <title>OpenMAIC</title>
+    <link href="https://openmaic.chat/" />
+    <updated>2026-12-19T08:31:45Z</updated>
+    <summary>[ai_api]  credits — Turning source material into a structured lesson involves more than putting information on slides. OpenMAIC accepts a PDF or a topic described in natural language, creates a lesson outline, and generates content for each scene. The resulting lesson can include slides, narration, quizzes, and hands-o</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:a1f01133bc4d9149</id>
+    <title>PaperOrchestra</title>
+    <link href="https://paperorchestra.org/" />
+    <updated>2026-12-19T08:31:44Z</updated>
+    <summary>[ai_api]  credits — A research workspace for graduate students, researchers and labs: find papers with DOI or arXiv links, summarise related work, outline a manuscript and generate LaTeX. Free credits for new accounts, with optional monthly plans.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:597be0d931f4eab5</id>
+    <title>[litellm] 价格大降 50%: typesafe/jev-preview（typesafe）</title>
+    <link href="https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json" />
+    <updated>2026-12-17T08:50:59Z</updated>
+    <summary>[ai_api] typesafe credits — typesafe/jev-preview 输入价 4.00e-08 → 2.00e-08 $/token（降 50%）。大幅降价常伴随官方促销或竞争拉新。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:7a4b6f28831663ba</id>
+    <title>Translator Max — free AI document translation (free tier, 90+ languages)</title>
+    <link href="https://translatormax.com" />
+    <updated>2026-12-19T08:31:45Z</updated>
+    <summary>[ai_api] Translator Max free_tier — Translator Max is a free-tier AI document translation tool rather than a credit grant — listed here under General as a free AI tool. **Who is it for?** Anyone who needs to translate whole documents (DOCX, PDF, PPTX) while keeping the original layout. No company, student email or credit card required</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:d34cb34bac9c8a88</id>
+    <title>ogcut: Screenshots and Open Graph images from a URL. 100 renders a month free, and cach</title>
+    <link href="https://ogcut.rjdp.space" />
+    <updated>2026-12-19T08:31:48Z</updated>
+    <summary>[devtool] ogcut free_tier — [APIs, Data, and ML] Screenshots and Open Graph images from a URL. 100 renders a month free, and cached repeats do not count.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:fb9f1b41d49bf5fa</id>
+    <title>automasend: Custom domain email forwarding to Gmail, Outlook, Slack, Discord, Telegram, Micr</title>
+    <link href="https://automasend.com" />
+    <updated>2026-12-19T08:31:48Z</updated>
+    <summary>[devtool] automasend free_tier — [Email] Custom domain email forwarding to Gmail, Outlook, Slack, Discord, Telegram, Microsoft Teams, and HMAC-SHA256 webhooks. Free tier includes 2 custom domains, unlimited aliases, 1,000 forwarded emails/month, and a 2-way masked reply proxy.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:9a2646d96bdb6404</id>
+    <title>VerificarEmails: Email verification service, you can validate each email address by form, on bulk</title>
+    <link href="https://www.verificaremails.com/en/" />
+    <updated>2026-12-19T08:31:48Z</updated>
+    <summary>[devtool] VerificarEmails free_tier — [Email] Email verification service, you can validate each email address by form, on bulk by using forms, API or MCP in your AI service. Free without register.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:d77cbf4b83c0ccd8</id>
+    <title>Claix: SQL firewall and scoped database access layer for AI agents over MCP and REST, s</title>
+    <link href="https://www.claix.dev/" />
+    <updated>2026-12-19T08:31:48Z</updated>
+    <summary>[devtool] Claix free_tier — [Generative AI] SQL firewall and scoped database access layer for AI agents over MCP and REST, supporting PostgreSQL, MySQL, MariaDB, SQL Server, and SQLite. Enforce multi-tenant row-scoped reads (Retrieve) and rule-based write checks and approvals (Guards). Free plan includes 50 retrieve calls/month, 1.000 guard checks/month, 1 database connection, and 1 workspace, no credit card required. [#opensource](https://github.com/claix-dev/claix-core)</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:19bd9cb40677b78e</id>
+    <title>Weflayr: Tracks AI cost and margin per customer for LLM apps. The SDK records the calls y</title>
+    <link href="https://weflayr.com/" />
+    <updated>2026-12-19T08:31:48Z</updated>
+    <summary>[devtool] Weflayr free_tier — [Generative AI] Tracks AI cost and margin per customer for LLM apps. The SDK records the calls you make to OpenAI, Anthropic, Google and other providers, and this cost observability is always free. The OpenAI-compatible gateway is also free when you use your own provider API keys.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:b0232cc9046536e8</id>
+    <title>BitHut: Smart hosting for sites, bots and scripts with one shared memory for the whole t</title>
+    <link href="https://bithut.app" />
+    <updated>2026-12-19T08:31:48Z</updated>
+    <summary>[paas] BitHut free_tier — [Web Hosting] Smart hosting for sites, bots and scripts with one shared memory for the whole team. Deploy your work straight from your AI assistant over MCP or from GitHub and GitLab, and keep project memory as docs, a log of decisions and personal notes. Free plan: one static site with no time limit, a custom domain with HTTPS and CDN, no credit card.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:39136547861d98b0</id>
+    <title>[FreeToken] 中文清单新增: Stability AI API</title>
+    <link href="https://github.com/AIPMAndy/FreeToken" />
+    <updated>2026-12-16T13:44:35Z</updated>
+    <summary>[ai_api] Stability AI API credits — FreeToken（中文免费 AI API 额度大全）新增条目 Stability AI API，核验日期 True。建议查看其注册活动并收编 watchlist。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:0b84dd826ea143e4</id>
+    <title>[FreeToken] 中文清单新增: Vercel AI Gateway Fish Audio</title>
+    <link href="https://github.com/AIPMAndy/FreeToken" />
+    <updated>2026-12-16T13:44:35Z</updated>
+    <summary>[ai_api] Vercel AI Gateway Fish Audio credits — FreeToken（中文免费 AI API 额度大全）新增条目 Vercel AI Gateway Fish Audio，核验日期 True。建议查看其注册活动并收编 watchlist。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:e7126a8177434f55</id>
+    <title>[FreeToken] 中文清单新增: deAPI 图片生成</title>
+    <link href="https://github.com/AIPMAndy/FreeToken" />
+    <updated>2026-12-16T13:44:35Z</updated>
+    <summary>[ai_api] deAPI 图片生成 credits — FreeToken（中文免费 AI API 额度大全）新增条目 deAPI 图片生成，核验日期 True。建议查看其注册活动并收编 watchlist。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:9e54aea1f8cd425e</id>
+    <title>[FreeToken] 中文清单新增: openKylin Token 中心</title>
+    <link href="https://github.com/AIPMAndy/FreeToken" />
+    <updated>2026-12-16T13:44:35Z</updated>
+    <summary>[ai_api] openKylin Token 中心 credits — FreeToken（中文免费 AI API 额度大全）新增条目 openKylin Token 中心，核验日期 True。建议查看其注册活动并收编 watchlist。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:20c6bb3a946ff126</id>
+    <title>[FreeToken] 中文清单新增: 腾讯 WorkBuddy 国际版 DeepSeek V4.1 Flash</title>
+    <link href="https://github.com/AIPMAndy/FreeToken" />
+    <updated>2026-12-16T13:44:35Z</updated>
+    <summary>[ai_api] 腾讯 WorkBuddy 国际版 DeepSeek V4.1 Flash credits — FreeToken（中文免费 AI API 额度大全）新增条目 腾讯 WorkBuddy 国际版 DeepSeek V4.1 Flash，核验日期 True。建议查看其注册活动并收编 watchlist。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:255eeb4be3c02271</id>
+    <title>[litellm] 价格大降 62%: empiriolabs/nova-pro-1-0（empiriolabs）</title>
+    <link href="https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json" />
+    <updated>2026-12-15T22:07:05Z</updated>
+    <summary>[ai_api] empiriolabs credits — empiriolabs/nova-pro-1-0 输入价 2.40e-06 → 9.00e-07 $/token（降 62%）。大幅降价常伴随官方促销或竞争拉新。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:9cbb68ff54f28976</id>
+    <title>[litellm] 价格大降 50%: empiriolabs/qwen3-8-omni-flash（empiriolabs）</title>
+    <link href="https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json" />
+    <updated>2026-12-15T22:07:05Z</updated>
+    <summary>[ai_api] empiriolabs credits — empiriolabs/qwen3-8-omni-flash 输入价 3.00e-07 → 1.50e-07 $/token（降 50%）。大幅降价常伴随官方促销或竞争拉新。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:b83c0768877402fe</id>
+    <title>[litellm] 新增免费模型: gemini/lyria-4（gemini）</title>
+    <link href="https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json" />
+    <updated>2026-12-15T22:07:05Z</updated>
+    <summary>[ai_api] gemini credits — litellm 价格库出现 gemini/lyria-4（gemini），输入价 0。免费档上线通常是拉新信号。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:39132c47fc1caa08</id>
+    <title>速抢，DMIT美国CN2 GIA VPS时隔三个月补货：11.9美元/月，国际线路36.9美元/年，支持支付宝/微信支付/Paypal</title>
+    <link href="https://www.vpsxxs.com/dmit20261215/" />
+    <updated>2026-12-19T08:31:49Z</updated>
+    <summary>[vps]  promo_code — DMIT最近三个月不但没促销，正价都套餐都没货了，这次终于补货美国AS3系列套餐，AS3系列采用AMD EPY [&amp;#8230;]</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:e06b4b9c7190cb36</id>
+    <title>[OpenRouter] 恢复免费免费模型供应商: z-ai（1 个 :free 模型）</title>
+    <link href="https://openrouter.ai/z-ai" />
+    <updated>2026-12-14T17:58:53Z</updated>
+    <summary>[ai_api] z-ai credits — z-ai 在 OpenRouter 上有 1 个 :free 模型（共 23 个模型），可 0 成本调用。新供应商挂免费模型通常在拉新，值得查看其官网注册活动。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:5f8439244946f583</id>
+    <title>[OpenRouter] 恢复免费免费模型供应商: ~z-ai（1 个 :free 模型）</title>
+    <link href="https://openrouter.ai/~z-ai" />
+    <updated>2026-12-14T17:58:53Z</updated>
+    <summary>[ai_api] ~z-ai credits — ~z-ai 在 OpenRouter 上有 1 个 :free 模型（共 4 个模型），可 0 成本调用。新供应商挂免费模型通常在拉新，值得查看其官网注册活动。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:5a7d183200d0ef1a</id>
+    <title>[FreeToken] 中文清单新增: AMD Token Factory</title>
+    <link href="https://github.com/AIPMAndy/FreeToken" />
+    <updated>2026-12-14T17:58:53Z</updated>
+    <summary>[ai_api] AMD Token Factory credits — FreeToken（中文免费 AI API 额度大全）新增条目 AMD Token Factory，核验日期 True。建议查看其注册活动并收编 watchlist。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:9b5d25ae7cf12939</id>
+    <title>[FreeToken] 中文清单新增: EdgeOne Makers</title>
+    <link href="https://github.com/AIPMAndy/FreeToken" />
+    <updated>2026-12-14T17:58:53Z</updated>
+    <summary>[ai_api] EdgeOne Makers credits — FreeToken（中文免费 AI API 额度大全）新增条目 EdgeOne Makers，核验日期 True。建议查看其注册活动并收编 watchlist。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:5a1f95616254101a</id>
+    <title>[FreeToken] 中文清单新增: LiveKit Inference</title>
+    <link href="https://github.com/AIPMAndy/FreeToken" />
+    <updated>2026-12-14T17:58:53Z</updated>
+    <summary>[ai_api] LiveKit Inference credits — FreeToken（中文免费 AI API 额度大全）新增条目 LiveKit Inference，核验日期 True。建议查看其注册活动并收编 watchlist。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:9a6762522f03f3fe</id>
+    <title>OpenFingerprint: Open source browser fingerprinting and signup abuse checks, server side included</title>
+    <link href="https://openfingerprint.com" />
+    <updated>2026-12-19T08:31:48Z</updated>
+    <summary>[devtool] OpenFingerprint free_tier — [APIs, Data, and ML] Open source browser fingerprinting and signup abuse checks, server side included. Self-host it or use the hosted API. 500 unique visitors/month free.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:598671e9f0210ce7</id>
+    <title>NovixLink美国NTT双ISP补货，最便宜中国优化住宅IP VPS：7.99加元/月，另有美国优化/高防/德国优化服务器，支付宝/Paypal</title>
+    <link href="https://www.vpsxxs.com/novixlink20261022/" />
+    <updated>2026-12-18T08:45:16Z</updated>
+    <summary>[vps]  promo_code — NovixLink诺联主机可能是卖美国住宅IP VPS最便宜的商家了，国庆节开始搞年付促销活动，才几天就卖光， [&amp;#8230;]</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:ad22da3d25da9334</id>
+    <title>Claudinio — $5 in credits</title>
+    <link href="https://claudin.io" />
+    <updated>2026-12-13T16:38:58Z</updated>
+    <summary>[ai_api] Claudinio credits — u003e u003cp u003eInstall it and sign in with your Claudinio account, and we add u003cstrong u003e amount u003c/strong u003e in free credit. One per device. u003c/p u003e email.app_install.cta Download Claudinio Code email.app_install.cta_url https://claudi…</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:99d10729ec4e608b</id>
+    <title>Volcengine-Ark — 免费额度</title>
+    <link href="https://www.volcengine.com/product/ark" />
+    <updated>2026-12-13T16:38:58Z</updated>
+    <summary>[ai_api] Volcengine-Ark credits — 支持 Claude Code、Cursor、TRAE 等 最佳实践 点击查看快速开始、提示词指南等最佳实践方案 最新福利 协作奖励计划二期全面升级，免费每日领取单模型最高 500 万 Tokens 按量付费 按需结算，成本可控 生产级保障 弹性并发延迟保障 免费额度 充分体验，试用无忧 应用实验室 应用拓展，能力进阶 Doubao-Seed-Evolving Doubao-Seed-2.1-pro Doubao-Seed-2.1-turbo Doubao-Seedance-2.0 Doubao-Seedance-2.5 …</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:7811870045001fa5</id>
+    <title>[litellm] 新增免费模型: opencode_go/subq-savant-1.4-free（opencode_go）</title>
+    <link href="https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json" />
+    <updated>2026-12-12T17:19:01Z</updated>
+    <summary>[ai_api] opencode_go credits — litellm 价格库出现 opencode_go/subq-savant-1.4-free（opencode_go），输入价 0。免费档上线通常是拉新信号。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:f356b7e6af637477</id>
+    <title>WePC荷兰原生IP VPS测评：看视频7万+速度，三网往返直连（联通去程绕美国），解锁荷兰Tiktok/澳大利亚AI人工智能平台</title>
+    <link href="https://www.vpsxxs.com/wepchelanyuanshengipvpsceping/" />
+    <updated>2026-12-17T08:51:00Z</updated>
+    <summary>[vps]  promo_code — WePC的全球TikTok_VPS系列大部分地区都是双ISP，不过也有部分地区是原生IP，比如前几天刚补货的“ [&amp;#8230;]</summary>
+  </entry>
+</feed>
