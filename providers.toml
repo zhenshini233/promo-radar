@@ -3809,3 +3809,10 @@ urls = [
 ]
 notes = "auto-enrolled from aicredits 2026-12-18"
 
+[[provider]]
+name = "Oathbreaker AI"
+urls = [
+    { label = "home", url = "https://oathbreaker.ai/docs" },
+]
+notes = "auto-enrolled from modelsdev 2026-12-24"
+
