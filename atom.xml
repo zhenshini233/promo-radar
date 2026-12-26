@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>promo-radar: 免费资源雷达</title>
+  <id>urn:promo-radar:feed</id>
+  <updated>2026-12-26T09:01:40Z</updated>
+  <entry>
+    <id>urn:promo-radar:offer:7b346309e8561d48</id>
+    <title>HyJobs: European job postings API from 11 countries. Free plan 500 postings per month.</title>
+    <link href="https://hyjobs.io" />
+    <updated>2026-12-26T09:01:38Z</updated>
+    <summary>[devtool] HyJobs free_tier — [APIs, Data, and ML] European job postings API from 11 countries. Free plan 500 postings per month.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:c3c81e2db285becf</id>
+    <title>MailPeel: AI email parser that turns forwarded emails into structured JSON for webhooks, G</title>
+    <link href="https://mailpeel.com" />
+    <updated>2026-12-26T09:01:38Z</updated>
+    <summary>[devtool] MailPeel free_tier — [APIs, Data, and ML] AI email parser that turns forwarded emails into structured JSON for webhooks, Google Sheets, CSV, REST API, and MCP. Free tier includes 50 emails/month, 2 parsers, 1 Google Sheet, and 2 read-only API keys, no credit card required.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:d4eabf5137bf6dda</id>
+    <title>Valinvo: API that creates and validates XRechnung, ZUGFeRD / Factur-X and Peppol BIS invo</title>
+    <link href="https://valinvo.bmk-hub.com" />
+    <updated>2026-12-26T09:01:38Z</updated>
+    <summary>[devtool] Valinvo free_tier — [APIs, Data, and ML] API that creates and validates XRechnung, ZUGFeRD / Factur-X and Peppol BIS invoices. Free for 100 documents a month with a free key, or 2 invoices a day without a key.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:8ff7a3293b271d29</id>
+    <title>ZexaHosting: Deploy Python or Node.js applications on a Swiss infrastructure for absolutely f</title>
+    <link href="https://zexahost.org" />
+    <updated>2026-12-26T09:01:39Z</updated>
+    <summary>[paas] ZexaHosting free_tier — [PaaS] Deploy Python or Node.js applications on a Swiss infrastructure for absolutely free, no credit card needed. The free tier gives you 0.25vCPU 256MiB RAM and 2GiB Storage, perfect for a simple bot. If we see interest, we will release paid plans as well. One app per user, suspended after 7 days turned off.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:e7d02c753aa0883c</id>
+    <title>VPS.CAT圣诞&amp;元旦促销：香港直连/HGC双ISP/美国双ISP/日本双ISP/德国9929优化线路，3.5美元/月起，支持支付宝</title>
+    <link href="https://www.vpsxxs.com/vps-cat20261225/" />
+    <updated>2026-12-25T09:29:17Z</updated>
+    <summary>[vps]  promo_code — VPS.CAT迎接2026年圣诞节和2027年元旦的到来，双旦促销中，全场七折优惠，包括中国香港直连、香港双I [&amp;#8230;]</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:a700193b49959379</id>
+    <title>TotHost越南VPS圣诞最高送5美元/5折/免费VPS，越南服务器1.78美元/月起，双ISP原生IP，支持支付宝/Paypal</title>
+    <link href="https://www.vpsxxs.com/tothost20261225/" />
+    <updated>2026-12-25T09:29:17Z</updated>
+    <summary>[vps]  promo_code — 越南本土商家TotHost的2026年促销活动来了，依然是玩小游戏送余额、或者打折券、或者免费VPS，余额和打 [&amp;#8230;]</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:b3e2be7b9bcf2a96</id>
+    <title>[litellm] 价格大降 75%: empiriolabs/perplexity-advanced-deep-research（empiriolabs）</title>
+    <link href="https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json" />
+    <updated>2026-12-25T09:29:16Z</updated>
+    <summary>[ai_api] empiriolabs credits — empiriolabs/perplexity-advanced-deep-research 输入价 1.20e-05 → 3.00e-06 $/token（降 75%）。大幅降价常伴随官方促销或竞争拉新。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:d70cf9b511218fb5</id>
+    <title>[litellm] 价格大降 68%: inferenceapis/deepseek-v4.1-flash（inferenceapis）</title>
+    <link href="https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json" />
+    <updated>2026-12-25T09:29:16Z</updated>
+    <summary>[ai_api] inferenceapis credits — inferenceapis/deepseek-v4.1-flash 输入价 4.00e-07 → 1.30e-07 $/token（降 68%）。大幅降价常伴随官方促销或竞争拉新。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:23c1d63c5dcf268f</id>
+    <title>[litellm] 价格大降 75%: inferenceapis/openai/gpt-oss-120b（inferenceapis）</title>
+    <link href="https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json" />
+    <updated>2026-12-25T09:29:16Z</updated>
+    <summary>[ai_api] inferenceapis credits — inferenceapis/openai/gpt-oss-120b 输入价 2.00e-07 → 5.00e-08 $/token（降 75%）。大幅降价常伴随官方促销或竞争拉新。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:0a18a8ffe30aa4fe</id>
+    <title>[litellm] 新增免费模型: opencode/big-pickle（opencode）</title>
+    <link href="https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json" />
+    <updated>2026-12-25T09:29:16Z</updated>
+    <summary>[ai_api] opencode credits — litellm 价格库出现 opencode/big-pickle（opencode），输入价 0。免费档上线通常是拉新信号。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:796361b26d131262</id>
+    <title>[litellm] 新增免费模型: opencode/mimo-v2.6-flash-free（opencode）</title>
+    <link href="https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json" />
+    <updated>2026-12-25T09:29:16Z</updated>
+    <summary>[ai_api] opencode credits — litellm 价格库出现 opencode/mimo-v2.6-flash-free（opencode），输入价 0。免费档上线通常是拉新信号。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:bf36a715e8ecb3ca</id>
+    <title>[litellm] 新增免费模型: opencode/muse-ember-1.1-free（opencode）</title>
+    <link href="https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json" />
+    <updated>2026-12-25T09:29:16Z</updated>
+    <summary>[ai_api] opencode credits — litellm 价格库出现 opencode/muse-ember-1.1-free（opencode），输入价 0。免费档上线通常是拉新信号。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:acb110833a865a4c</id>
+    <title>[litellm] 新增免费模型: opencode/nemotron-3.5-super-vl-free（opencode）</title>
+    <link href="https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json" />
+    <updated>2026-12-25T09:29:16Z</updated>
+    <summary>[ai_api] opencode credits — litellm 价格库出现 opencode/nemotron-3.5-super-vl-free（opencode），输入价 0。免费档上线通常是拉新信号。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:f10c9a9152099be3</id>
+    <title>[litellm] 新增免费模型: opencode_go/iceman-contributor-free（opencode_go）</title>
+    <link href="https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json" />
+    <updated>2026-12-25T09:29:16Z</updated>
+    <summary>[ai_api] opencode_go credits — litellm 价格库出现 opencode_go/iceman-contributor-free（opencode_go），输入价 0。免费档上线通常是拉新信号。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:ac8c1e4c9653f4b0</id>
+    <title>TrustedRouter — free credit</title>
+    <link href="https://trustedrouter.com" />
+    <updated>2026-12-25T09:29:16Z</updated>
+    <summary>[ai_api] TrustedRouter credits — Uncensored DeepSeek for cyberdefense How to evaluate a private DeepSeek API How to choose an LLM API for agents Get started with free credit No card required. Start with free starter credit. Every model. One verifiable prompt path. Start building Talk to sales TrustedRo…</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:1868b930f1124e2e</id>
+    <title>Maple-Hosting荷兰独服无视所有DMCA投诉，84TB硬盘，389美元/月起，支持支付宝/微信支付/Paypal</title>
+    <link href="https://www.vpsxxs.com/maple-hosting20261224/" />
+    <updated>2026-12-25T09:29:17Z</updated>
+    <summary>[vps]  promo_code — 老牌荷兰抗投诉服务器商家Maple-Hosting好长时间没搞促销了，这次拿出来两款超大硬盘荷兰独立服务器，一 [&amp;#8230;]</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:25e6d2b01102fb89</id>
+    <title>干杯云美国加州ATT真家宽圣诞节9折：124.2元/月起，支持支付宝/微信支付</title>
+    <link href="https://www.vpsxxs.com/ganbeiyun20261224/" />
+    <updated>2026-12-25T09:29:17Z</updated>
+    <summary>[vps]  promo_code — 干杯云（usvps24）官方开通了X账号，这2026年圣诞节促销活动就是关注账号送9折优惠券，优惠券可以用来购 [&amp;#8230;]</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:e06a7b351c658989</id>
+    <title>[litellm] 价格大降 50%: wandb/Qwen/Qwen3.8-27B（wandb）</title>
+    <link href="https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json" />
+    <updated>2026-12-24T09:18:56Z</updated>
+    <summary>[ai_api] wandb credits — wandb/Qwen/Qwen3.8-27B 输入价 4.00e-07 → 2.00e-07 $/token（降 50%）。大幅降价常伴随官方促销或竞争拉新。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:f1ce83f69bb12638</id>
+    <title>[litellm] 价格大降 54%: wandb/deepseek-ai/DeepSeek-V4-Flash-0731（wandb）</title>
+    <link href="https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json" />
+    <updated>2026-12-24T09:18:56Z</updated>
+    <summary>[ai_api] wandb credits — wandb/deepseek-ai/DeepSeek-V4-Flash-0731 输入价 1.30e-07 → 6.00e-08 $/token（降 54%）。大幅降价常伴随官方促销或竞争拉新。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:9ed850b3fc0ff6a9</id>
+    <title>PanstarCloud美国LAX DC1/DC2补货，双向CN2 GIA/9929/CMIN2，洛杉矶双ISP也补货，5.59美元/月起，支持支付宝</title>
+    <link href="https://www.vpsxxs.com/panstarcloud20261223/" />
+    <updated>2026-12-25T09:29:17Z</updated>
+    <summary>[vps]  promo_code — PanstarCloud美国LAX Premium套餐DC1机房缺货三个月了，DC2机房也缺货一个多月了，这次 [&amp;#8230;]</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:06c0021dd45f3ab9</id>
+    <title>AlexHost新增支持支付宝和微信支付，圣诞节新增芬兰VPS，另有瑞典独立服务器参与促销，无视DMCA滥用投诉/可匿名，支持Paypal/加密货币</title>
+    <link href="https://www.vpsxxs.com/alexhos20261224/" />
+    <updated>2026-12-25T09:29:17Z</updated>
+    <summary>[vps]  promo_code — 老牌抗投诉服务器商家AlexHost新增支持支付宝和微信支付付款，以后中国用户购买更方便了，当然以前的Payp [&amp;#8230;]</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:5aa5e27b8748f03a</id>
+    <title>Kosmik Compute — $10 in free credits</title>
+    <link href="https://koscompute.com" />
+    <updated>2026-12-23T09:04:16Z</updated>
+    <summary>[ai_api] Kosmik Compute credits — request. The whole change base_url = "https://api.openai.com/v1" base_url = "https://api.koscompute.com/v1" Explore the API → Get free credits Top up at least $5 and we add $10 in free credits. Rent dedicated GPUs in Prague For teams that want to operate the GPUs themselv…</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:bd88d18d59917b82</id>
+    <title>Jiekou.AI — free credits</title>
+    <link href="https://jiekou.ai" />
+    <updated>2026-12-23T09:04:16Z</updated>
+    <summary>[ai_api] Jiekou.AI credits — messagefdfb5d00 Search models src/app/models-console/llm-playground/components/modes/ChatModeView.messageb35b0e64 Using free credits src/app/models-console/llm-playground/components/try-model/tryModel.jiekouAi Performance on Interface AI src/app/models-con…</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:2c7a591cc1b8eb67</id>
+    <title>speechmatics.com — $100 in credits</title>
+    <link href="https://speechmatics.com" />
+    <updated>2026-12-23T09:04:16Z</updated>
+    <summary>[ai_api] speechmatics.com credits — d contact center analytics across international markets. For the full technical breakdown, see our speech-to-text API. Start with $100 in credit, no card required. With volume options and enterprise support when your product is ready for more. Free Get started with our spee…</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:9eff09d285ae1803</id>
+    <title>DediByte美国达拉斯VPS：1核1G/25GB NVMe/20TB流量/10Gbps/3.99美元/月，支持Paypal</title>
+    <link href="https://www.vpsxxs.com/dedibyte20261223/" />
+    <updated>2026-12-23T09:04:16Z</updated>
+    <summary>[vps]  promo_code — DediByte对自己美国达拉斯机房所有VPS套餐循环20%优惠，所有独立服务器循环15%优惠，优惠后3.99 [&amp;#8230;]</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:60fd5506b13f46ff</id>
+    <title>圣诞节Ava.Hosting摩尔多瓦抗投诉VPS/虚拟主机/独服：1.8欧元/月起，无视DMCA/可匿名/可选Windows/支持Paypal/加密货币</title>
+    <link href="https://www.vpsxxs.com/ava-hosting20261223/" />
+    <updated>2026-12-24T09:18:57Z</updated>
+    <summary>[vps]  promo_code — Ava.Hosting2026年圣诞节优惠促销活动进行中，从今天开始到2027年1月8日，全场一次性优惠10% [&amp;#8230;]</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:ef687ede9de66650</id>
+    <title>NetAPI: Domain list data API. Without a key: 1,000 requests/day to the free JSON methods</title>
+    <link href="https://netapi.com/help/api/" />
+    <updated>2026-12-26T09:01:38Z</updated>
+    <summary>[devtool] NetAPI free_tier — [APIs, Data, and ML] Domain list data API. Without a key: 1,000 requests/day to the free JSON methods (rank in its Top 1M, checks against its compromised-domain, compromised-IP and adult-site lists, zone figures) and a search of newly registered domains. A free account adds domain and reverse IP lookups (50/day). The Top 1M and the threat lists are free daily downloads under CC BY 4.0.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:d6c5b998281ed971</id>
+    <title>UrlChart: Legacy Google Image Charts compatible PNG rendering API (including QR codes). Fr</title>
+    <link href="https://urlchart.com" />
+    <updated>2026-12-26T09:01:39Z</updated>
+    <summary>[storage] UrlChart free_tier — [Storage and Media Processing] Legacy Google Image Charts compatible PNG rendering API (including QR codes). Free tier includes 1,000 unique renders/month per IP (edge cache hits uncounted), no signup, API key, or watermark, up to 1000 px / 1 MP.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:7eb4f6c8b9ec2838</id>
+    <title>PawnHoster加拿大VPS：1核2G/25GB NVMe/无限流量/1Gbps/59.88美元/年，支持Paypal</title>
+    <link href="https://www.vpsxxs.com/pawnhoster20261222/" />
+    <updated>2026-12-23T09:04:16Z</updated>
+    <summary>[vps]  promo_code — PawnHoster年末特惠促销自己的加拿大机房KVM VPS，以下三个套餐年付直接优惠，最高优惠50%，包含 [&amp;#8230;]</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:1cae7b65881e6b99</id>
+    <title>JustHost冬至重磅放价：香港/新加坡/纽约不限流量VPS年付首年6折或长期8折，支持支付宝/Paypal</title>
+    <link href="https://www.vpsxxs.com/justhost20261221/" />
+    <updated>2026-12-23T09:04:16Z</updated>
+    <summary>[vps]  promo_code — 这个冬至，提前为新一年的网站、应用和开发环境选好 VPS。JustHost.Asia 带来两种优惠：想一次备好 [&amp;#8230;]</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:3629aa641b878d4a</id>
+    <title>DeepSeek 将在网页和 App 端推出付费功能，但不是订阅制</title>
+    <link href="https://www.oschina.net/news/504445" />
+    <updated>2026-12-23T09:04:16Z</updated>
+    <summary>[devtool]  free_tier — 12 月 21 日晚，《晚点 LatePost》放出独家消息：DeepSeek 即将在网页端和 App 端推出付费功能。报道里最值得关注的是它不打算做订阅制——网页和 App 默认免费，用户把免费额度用完之后自己打开付费开关，按量计费，单价参照现有的 API 价目表，付费用户后续还会有其他权益。 这是 DeepSeek 成立以来第一次向网页和 Ap...</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:b8c59e0a1f37eb04</id>
+    <title>Reverhost: Host Docker apps, Postgres databases and S3 storage. Free plan includes 5 apps (</title>
+    <link href="https://reverhost.com/" />
+    <updated>2026-12-26T09:01:39Z</updated>
+    <summary>[paas] Reverhost free_tier — [PaaS] Host Docker apps, Postgres databases and S3 storage. Free plan includes 5 apps (0.5 vCPU, 256MB RAM each), 5 databases (128MB each), 5 buckets (256MB each) and 150 build minutes/month. Apps sleep after 60 minutes idle.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:cce7691058b8558f</id>
+    <title>xip.nz: Free public wildcard DNS for local development and testing provided by [BTIT](ht</title>
+    <link href="https://xip.nz/" />
+    <updated>2026-12-26T09:01:39Z</updated>
+    <summary>[cdn] xip.nz free_tier — [DNS] Free public wildcard DNS for local development and testing provided by [BTIT](https://btit.nz) and hosted in Wellington, New Zealand. A hostname such as `app.192-168-1-42.xip.nz` resolves to `192.168.1.42`. No account or API key required.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:4c5e5648db385d0a</id>
+    <title>YugabyteDB AMP (aka Aeon): Serverless Postgres, offering 1 cluster (currently always-on) with 2 vCPU, 16GB </title>
+    <link href="https://docs.yugabyte.com/stable/yugabyte-cloud/serverless/" />
+    <updated>2026-12-26T09:01:39Z</updated>
+    <summary>[database] YugabyteDB AMP (aka Aeon) free_tier — [Managed Data Services] Serverless Postgres, offering 1 cluster (currently always-on) with 2 vCPU, 16GB RAM &amp; 100GB disk</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:0908ee06637eef7f</id>
+    <title>Railway: Deploy containers, databases, sandboxes, etc. Free plan includes $5 in monthly c</title>
+    <link href="https://railway.com/" />
+    <updated>2026-12-26T09:01:39Z</updated>
+    <summary>[paas] Railway free_tier — [PaaS] Deploy containers, databases, sandboxes, etc. Free plan includes $5 in monthly credits, 3 web services (1 vCPU, 0.5GB RAM each), 0.5GB volume storage &amp; 10GB bucket storage (higher resources limits during 1st month)</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:c65a5c373052191a</id>
+    <title>Hoody: Cloud Linux machines for AI &amp; dev; 3 always-on computers with 2 vCPU, 3GB RAM &amp; </title>
+    <link href="https://hoody.com/" />
+    <updated>2026-12-26T09:01:39Z</updated>
+    <summary>[cloud] Hoody free_tier — [IaaS] Cloud Linux machines for AI &amp; dev; 3 always-on computers with 2 vCPU, 3GB RAM &amp; 20GB disk each for free (limited stock), no card required; desktop GUI, shell, etc. included</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:96ba32ad1d990305</id>
+    <title>Upstash Box: Cloud microVMs for agents; 5 CPU-hrs per month &amp; 10 concurrent boxes, each with </title>
+    <link href="https://upstash.com/box" />
+    <updated>2026-12-26T09:01:39Z</updated>
+    <summary>[cloud] Upstash Box free_tier — [IaaS] Cloud microVMs for agents; 5 CPU-hrs per month &amp; 10 concurrent boxes, each with 2 vCPU, 4GB RAM, 10GB disk &amp; 1h idle sleep</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:c88f5faba11b1350</id>
+    <title>PanstarCloud日本东京INF云服务器首发优惠：9.09美元/月，日本原生IP/AMD Ryzen 9 9950X/DDR5，支持支付宝</title>
+    <link href="https://www.vpsxxs.com/panstarcloud20261219/" />
+    <updated>2026-12-22T09:31:30Z</updated>
+    <summary>[vps]  promo_code — PanstarCloud日本东京云服务器JP INF全新首发优惠促销中，日本东京机房，采用日本原生IP，搭载A [&amp;#8230;]</summary>
+  </entry>
+</feed>
