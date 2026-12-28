@@ -3816,3 +3816,17 @@ urls = [
 ]
 notes = "auto-enrolled from modelsdev 2026-12-24"
 
+[[provider]]
+name = "attractiveness-test.io"
+urls = [
+    { label = "home", url = "https://attractiveness-test.io" },
+]
+notes = "auto-enrolled from aicredits 2026-12-28"
+
+[[provider]]
+name = "pixzoo.ai"
+urls = [
+    { label = "home", url = "https://pixzoo.ai" },
+]
+notes = "auto-enrolled from aicredits 2026-12-28"
+
