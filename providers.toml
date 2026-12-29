@@ -3830,3 +3830,10 @@ urls = [
 ]
 notes = "auto-enrolled from aicredits 2026-12-28"
 
+[[provider]]
+name = "zipline.fast"
+urls = [
+    { label = "home", url = "https://zipline.fast" },
+]
+notes = "auto-enrolled from aicredits 2026-12-29"
+
