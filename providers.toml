@@ -3837,3 +3837,17 @@ urls = [
 ]
 notes = "auto-enrolled from aicredits 2026-12-29"
 
+[[provider]]
+name = "muse-video.ai"
+urls = [
+    { label = "home", url = "https://muse-video.ai" },
+]
+notes = "auto-enrolled from aicredits 2026-12-30"
+
+[[provider]]
+name = "Gnani AI"
+urls = [
+    { label = "docs", url = "https://docs.gnani.ai/api/LLM/overview" },
+]
+notes = "auto-enrolled from modelsdev 2026-12-30"
+
