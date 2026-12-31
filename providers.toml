@@ -3851,3 +3851,10 @@ urls = [
 ]
 notes = "auto-enrolled from modelsdev 2026-12-30"
 
+[[provider]]
+name = "facelookup.net"
+urls = [
+    { label = "home", url = "https://facelookup.net" },
+]
+notes = "auto-enrolled from aicredits 2026-12-31"
+
