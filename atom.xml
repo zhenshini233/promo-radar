@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>promo-radar: 免费资源雷达</title>
+  <id>urn:promo-radar:feed</id>
+  <updated>2027-01-02T09:34:43Z</updated>
+  <entry>
+    <id>urn:promo-radar:offer:91fc2ed9f459b0d1</id>
+    <title>InternetData: Trusted IP data and domain intelligence. Free 50k requests per month, offering g</title>
+    <link href="https://internetdata.io" />
+    <updated>2027-01-02T09:34:41Z</updated>
+    <summary>[devtool] InternetData free_tier — [APIs, Data, and ML] Trusted IP data and domain intelligence. Free 50k requests per month, offering geolocation, anonymity, ownership, network, services and domain data.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:ee934697f004da60</id>
+    <title>Cronlark: Heartbeat monitoring for cron jobs and scheduled tasks. Alerts you when a job is</title>
+    <link href="https://cronlark.com" />
+    <updated>2027-01-02T09:34:41Z</updated>
+    <summary>[devtool] Cronlark free_tier — [Monitoring] Heartbeat monitoring for cron jobs and scheduled tasks. Alerts you when a job is late, missing or reports a failure, then again on return to success. Free for personal projects, up to 20 monitors.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:c07713913787145c</id>
+    <title>Mailvetted: 100 free email verifications per month</title>
+    <link href="https://mailvetted.com" />
+    <updated>2027-01-02T09:34:41Z</updated>
+    <summary>[devtool] Mailvetted free_tier — [Email] 100 free email verifications per month</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:cde9972839f30917</id>
+    <title>NodeMach美国CN2 GIA：8美元/月，加州Verizon真家宽28.8美元/月，年付优惠更大，支持支付宝/Paypal</title>
+    <link href="https://www.vpsxxs.com/nodemach20270102/" />
+    <updated>2027-01-02T09:34:41Z</updated>
+    <summary>[vps]  promo_code — NodeMach就是原来的vircs，NodeMach成立的时候说只做vircs原来美国ATT真家宽老用户的售 [&amp;#8230;]</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:765a69d282db0bb5</id>
+    <title>OneTechCloud新年促销香港CN2/香港CMI/德国9929/英国ISP/美国CN2 GIA/美国9929/美国双ISP VPS：25.2元/月起，支持支付宝</title>
+    <link href="https://www.vpsxxs.com/onetechcloud20270101/" />
+    <updated>2027-01-02T09:34:41Z</updated>
+    <summary>[vps]  promo_code — OneTechCloud2027新年促销活动来了，全场月付9折季付8折，包括美国CN2 GIA、美国洛杉矶CE [&amp;#8230;]</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:a04edce0571eb121</id>
+    <title>【补货速抢】六六云德国优化线路服务器：249元/年，英国ISP/德国ISP八折，支持支付宝</title>
+    <link href="https://www.vpsxxs.com/liuliuyun20261103/" />
+    <updated>2027-01-02T09:34:41Z</updated>
+    <summary>[vps]  promo_code — 六六云以前在德国只有双ISP套餐，VPS小学生之前也测评过，这次六六云上线德国优化线路套餐，并且推出两款年付特 [&amp;#8230;]</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:5785a096c0558d39</id>
+    <title>ATTVPS美西ATT真家宽新年大促低至6折：27.44美元/月、221.79美元/年起，独享带宽/可选Windows/AMD EPYC，支持支付宝/微信/Paypal</title>
+    <link href="https://www.vpsxxs.com/attvps20261231/" />
+    <updated>2027-01-02T09:34:41Z</updated>
+    <summary>[vps]  promo_code — ATTVPS一整年都没促销过，这次在2026年最后一天搞了个促销，从今天开始到2027年1月29日，美国加州尔 [&amp;#8230;]</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:d1330c65aa84a870</id>
+    <title>[free-llm-apis] 供应商清单新增: FLOPMesh（4 个免费模型）</title>
+    <link href="https://github.com/mnfst/awesome-free-llm-apis" />
+    <updated>2026-12-31T09:50:44Z</updated>
+    <summary>[ai_api] FLOPMesh credits — awesome-free-llm-apis 清单（inference_provider）新增 FLOPMesh，标注 4 个免费模型。建议进官网确认注册活动并收编 watchlist。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:dfab391810ac0d80</id>
+    <title>[free-llm-apis] 供应商清单新增: InferDex（1 个免费模型）</title>
+    <link href="https://github.com/mnfst/awesome-free-llm-apis" />
+    <updated>2026-12-31T09:50:44Z</updated>
+    <summary>[ai_api] InferDex credits — awesome-free-llm-apis 清单（inference_provider）新增 InferDex，标注 1 个免费模型。建议进官网确认注册活动并收编 watchlist。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:dc2f15504bc98c78</id>
+    <title>[free-llm-apis] 供应商清单新增: deRouter（1 个免费模型）</title>
+    <link href="https://github.com/mnfst/awesome-free-llm-apis" />
+    <updated>2026-12-31T09:50:44Z</updated>
+    <summary>[ai_api] deRouter credits — awesome-free-llm-apis 清单（inference_provider）新增 deRouter，标注 1 个免费模型。建议进官网确认注册活动并收编 watchlist。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:40486e2208d7112b</id>
+    <title>[free-llm-apis] 供应商清单新增: dl.new（1 个免费模型）</title>
+    <link href="https://github.com/mnfst/awesome-free-llm-apis" />
+    <updated>2026-12-31T09:50:44Z</updated>
+    <summary>[ai_api] dl.new credits — awesome-free-llm-apis 清单（inference_provider）新增 dl.new，标注 1 个免费模型。建议进官网确认注册活动并收编 watchlist。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:a5ba889804633c7c</id>
+    <title>[FreeToken] 中文清单新增: AMD AI Startup Program</title>
+    <link href="https://github.com/AIPMAndy/FreeToken" />
+    <updated>2026-12-31T09:50:44Z</updated>
+    <summary>[ai_api] AMD AI Startup Program credits — FreeToken（中文免费 AI API 额度大全）新增条目 AMD AI Startup Program，核验日期 True。建议查看其注册活动并收编 watchlist。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:f24837ef86ba89df</id>
+    <title>[FreeToken] 中文清单新增: AMD 开发者会员</title>
+    <link href="https://github.com/AIPMAndy/FreeToken" />
+    <updated>2026-12-31T09:50:44Z</updated>
+    <summary>[ai_api] AMD 开发者会员 credits — FreeToken（中文免费 AI API 额度大全）新增条目 AMD 开发者会员，核验日期 True。建议查看其注册活动并收编 watchlist。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:c0229ca24e458cac</id>
+    <title>[FreeToken] 中文清单新增: Scaleway Serverless</title>
+    <link href="https://github.com/AIPMAndy/FreeToken" />
+    <updated>2026-12-31T09:50:44Z</updated>
+    <summary>[ai_api] Scaleway Serverless credits — FreeToken（中文免费 AI API 额度大全）新增条目 Scaleway Serverless，核验日期 True。建议查看其注册活动并收编 watchlist。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:a25224b527b75fc2</id>
+    <title>ovhcloud.com — $200 in free credits</title>
+    <link href="https://ovhcloud.com" />
+    <updated>2026-12-31T09:50:44Z</updated>
+    <summary>[ai_api] ovhcloud.com credits — ge Solutions Containerization and Orchestration Cloud Databases Cloud Analytics Pay-As-You-Go Create your first project - $200 in free credits OVHcloud Enterprise Solutions for Your Business Whether you need to manage cost, infrastructure capacity, and agility of resource…</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:d42353fae62fc576</id>
+    <title>Gainflow: Web scraping, search, brand data API. Free 1k credits per month</title>
+    <link href="https://gainflow.ai/" />
+    <updated>2027-01-02T09:34:41Z</updated>
+    <summary>[devtool] Gainflow free_tier — [APIs, Data, and ML] Web scraping, search, brand data API. Free 1k credits per month</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:2e8b927ac0421522</id>
+    <title>Jobven: JSON API for jobs read directly from employers' own careers sites and applicant </title>
+    <link href="https://jobven.com" />
+    <updated>2027-01-02T09:34:41Z</updated>
+    <summary>[devtool] Jobven free_tier — [APIs, Data, and ML] JSON API for jobs read directly from employers' own careers sites and applicant tracking systems. Covers over 50 Major ATS platforms such as Workday, Greenhouse, Lever, Ashby, SmartRecruiters and more. Get jobs via a Search API and webhooks, plus a MCP server.  Free plan: 300 jobs a month, plus 2,500 in the first 7 days.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:18c616ad0f83c5e1</id>
+    <title>OrangeVPS香港/新加坡/日本VPS：30.5美元/年，限量25台，支持支付宝/微信/Paypal</title>
+    <link href="https://www.vpsxxs.com/orangevps20261231/" />
+    <updated>2027-01-02T09:34:41Z</updated>
+    <summary>[vps]  promo_code — OrangeVPS2027元旦促销，中国香港、新加坡、日本服务器优惠促销，最高年付优惠47%，优惠后最低30. [&amp;#8230;]</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:bfb60910538fd1d0</id>
+    <title>华纳云2026年终大促：日本优化/香港CN2/新加坡CN2/美国CN2云服务器买10送2，CN2高防大带宽服务器999元起，充值返利，支持支付宝</title>
+    <link href="https://www.vpsxxs.com/huanayun20261231/" />
+    <updated>2027-01-02T09:34:41Z</updated>
+    <summary>[vps]  promo_code — 2026年终收官福利来袭！香港本土IDC华纳云年终狂欢，以充值返利、云服务器买10送2、服务器限时特价四重好礼 [&amp;#8230;]</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:abf128fc9b1f1cbe</id>
+    <title>Face Lookup — reverse face search across public web sources</title>
+    <link href="https://facelookup.net/" />
+    <updated>2027-01-02T09:34:37Z</updated>
+    <summary>[ai_api] Face Lookup credits — Face Lookup helps you check where your own portrait or a portrait you are authorized to use appears online. Upload a photo, review similar faces found on public pages, and open the available source links directly from the results. Who it is for: anyone looking for a reverse face search to trace auth</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:e0783328f9d71bb7</id>
+    <title>AI工具满天飞，这么多免费额度怎么用才不浪费？</title>
+    <link href="https://juejin.cn/post/7724894876807086106" />
+    <updated>2026-12-30T09:52:23Z</updated>
+    <summary>[devtool]  free_tier — 现在AI 工具满天飞，Claude Code、Codex、Trae、Qoder CN，搞的人眼花缭乱，怎么根据不同的任务选择不同的工具呢？</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:8e2f58522f114aa3</id>
+    <title>Muse Video — multi-scene AI video generator with synchronized sound</title>
+    <link href="https://muse-video.ai/" />
+    <updated>2027-01-02T09:34:37Z</updated>
+    <summary>[ai_api] Muse Video credits — Muse Video is a prompt-to-video generator for creators who want a full clip rather than a single shot. Type a prompt and it produces a multi-scene video with synchronized sound and consistent styling; clips run up to 30 seconds. What you can make: build a longer story across scenes, extend a shot, o</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:55ce99db9f3c7f1d</id>
+    <title>Qiniu — 免费额度</title>
+    <link href="https://qiniu.com" />
+    <updated>2026-12-29T09:59:36Z</updated>
+    <summary>[ai_api] Qiniu credits — 咨询 240 万+ 开发者与企业 150 + 主流模型 1 万亿+ 托管文件 99.99 % 高可用 SLA 精选活动 年终优惠 12 月年终囤货季 云资源 0.8 折起，模型资源包 19.9 元起。 → 模型体验 每日最高 10 亿 Token 限免 认证领免费额度，符合充值条件可提升上限。 → 合作招募 成为 AI 推荐官 推荐有效商机领好礼，成交最高享 20% 返佣。 → 产品矩阵 大模型服务 模态丰富、便捷接入、高性价比的模型 API 服务 大语言模型 API 热门 → 统一 API 聚合主流大模型，推理加速、企业…</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:db232d5ee957f85e</id>
+    <title>Bee by HEOSSI — free tier</title>
+    <link href="https://heossi.com" />
+    <updated>2026-12-29T09:59:36Z</updated>
+    <summary>[ai_api] Bee by HEOSSI free_tier — Choose QNSI when you must move to post-quantum cryptography and show an auditor, customer or regulator that you did. Start on the free tier with no credit card. Paid plans add capacity and controls. QNSI is running in production and open to customers. What you can use …</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:cbba66928eadc0d5</id>
+    <title>trelis.com — $10 credit</title>
+    <link href="https://trelis.com" />
+    <updated>2026-12-29T09:59:36Z</updated>
+    <summary>[ai_api] trelis.com credits — d by SOC 2 Type II. Start building Sign in to the console to create an API key, add prepaid credits, or share your referral link ($10 credit each on a first $20+ top-up).</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:e1b7c458b05afeec</id>
+    <title>amonit.dev: Takes your monitoring alerts and wakes up whoever is on call, escalating to the </title>
+    <link href="https://www.amonit.dev" />
+    <updated>2027-01-02T09:34:41Z</updated>
+    <summary>[devtool] amonit.dev free_tier — [Monitoring] Takes your monitoring alerts and wakes up whoever is on call, escalating to the next person if they don't answer. Free for up to 5 users with no time limit: unlimited alerts, push and email notifications, plus 20 phone calls total.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:ccb009a471a98366</id>
+    <title>Zipline: 12,000 free vCPU-minutes a month for GitHub Actions</title>
+    <link href="https://zipline.fast/pricing" />
+    <updated>2027-01-02T09:34:37Z</updated>
+    <summary>[ai_api] Zipline credits — Zipline runs GitHub Actions jobs on fast Linux machines. It's our own product, I'm the CTO. **Who is this for?** Everybody who uses GitHub Actions on github.com: people, open source projects and companies. No student email, no application. **What exactly is free?** 12,000 vCPU-minutes every month. T</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:2c57e274ff5df67d</id>
+    <title>[litellm] 价格大降 100%: embed-multilingual-light-v3.0（cohere）</title>
+    <link href="https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json" />
+    <updated>2026-12-28T10:20:19Z</updated>
+    <summary>[ai_api] cohere credits — embed-multilingual-light-v3.0 输入价 1.00e-04 → 1.00e-07 $/token（降 100%）。大幅降价常伴随官方促销或竞争拉新。</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:b124d3a6449c16a1</id>
+    <title>Aceituno: European webhook gateway: avoid losing your webhooks. It has a dashboard with al</title>
+    <link href="https://aceituno.io" />
+    <updated>2027-01-02T09:34:41Z</updated>
+    <summary>[devtool] Aceituno free_tier — [APIs, Data, and ML] European webhook gateway: avoid losing your webhooks. It has a dashboard with all your events, retries, replay, filters and rate limits. Comes with its own API and Terraform provider. The free account includes up to 10,000 events a month and 7 days of retention, no credit card needed.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:be4310788c020921</id>
+    <title>MockAPI.com: Create and host mock REST and GraphQL APIs with realistic data, stateful CRUD, s</title>
+    <link href="https://mockapi.com/" />
+    <updated>2027-01-02T09:34:41Z</updated>
+    <summary>[devtool] MockAPI.com free_tier — [APIs, Data, and ML] Create and host mock REST and GraphQL APIs with realistic data, stateful CRUD, simulated latency, rate limits, and error scenarios. Supports OpenAPI and Postman imports, and MCP integration for AI agents. Free forever with 3 projects, 25 endpoints per project, and 2,000 requests per month per project.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:5abf7e1f0b683f6d</id>
+    <title>Zipline CI/CD: Ultra cheap ci runners, 5x cheaper then github with great performance. Free plan</title>
+    <link href="https://zipline.fast" />
+    <updated>2027-01-02T09:34:41Z</updated>
+    <summary>[devtool] Zipline CI/CD free_tier — [CI and CD] Ultra cheap ci runners, 5x cheaper then github with great performance. Free plan includes up to 12,000 vCPU-minutes every month (6,000 minutes on a 2 vCPU machine), no card needed.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:0cef1d2559f65224</id>
+    <title>ValidBounce: Email verification by web app, bulk upload and REST API. It checks syntax, MX an</title>
+    <link href="https://validbounce.io/" />
+    <updated>2027-01-02T09:34:41Z</updated>
+    <summary>[devtool] ValidBounce free_tier — [Email] Email verification by web app, bulk upload and REST API. It checks syntax, MX and SMTP, includes specialist AOL and Yahoo mailbox validation, and flags disposable, role-based and catch-all addresses. Free tier: 100 free credits after email confirmation, then 100 more renewed automatically each month, no credit card required, plus 5 single checks per 24 hours without an account.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:c5b99988b88178b2</id>
+    <title>Prontaro: Expose local services to public URL. Free HTTPS tunnels, MCP, inspector, OAuth w</title>
+    <link href="https://prontaro.com" />
+    <updated>2027-01-02T09:34:41Z</updated>
+    <summary>[cdn] Prontaro free_tier — [Tunneling, WebRTC, Web Socket Servers and Other Routers] Expose local services to public URL. Free HTTPS tunnels, MCP, inspector, OAuth with persistent URL. 2 tunnels / 40k requests/mo for free.</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:32864a1cd07003a8</id>
+    <title>【七周年】六六云美国双ISP：199元/年，史上最便宜美西住宅VPS，美/英/德/日/韩/港/菲双ISP八折，支持支付宝</title>
+    <link href="https://www.vpsxxs.com/liuliuyun20261227/" />
+    <updated>2026-12-31T09:50:44Z</updated>
+    <summary>[vps]  promo_code — 六六云成立七周年庆典，全场8折优惠，包括美国双ISP 9929、美国GTT双ISP、美国NTT双ISP、美国三 [&amp;#8230;]</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:d652ac9d72961272</id>
+    <title>Attractiveness Test — AI face analysis with 88 front-view measurements</title>
+    <link href="https://attractiveness-test.io/" />
+    <updated>2027-01-02T09:34:37Z</updated>
+    <summary>[ai_api] Attractiveness Test credits — Attractiveness Test is a browser-based face analysis tool for anyone curious about facial proportions and symmetry. Upload one front-facing photo to see 88 front-view measurements; adding an optional side photo extends the analysis by 35 more, for up to 123 measurements in total. Who it is for: user</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:25f3186f318e93f5</id>
+    <title>PixZoo: 4 free credits on signup for AI image and video generation</title>
+    <link href="https://pixzoo.ai/en/mcp/" />
+    <updated>2027-01-02T09:34:35Z</updated>
+    <summary>[ai_api] PixZoo credits — pixzoo runs a remote MCP server for AI image generation. Connect it from Claude Code, Codex or Cursor: send the authorization prompt, sign in and approve the one-time code, then describe what you need in plain words. Your assistant can look up models such as Nano Banana, Grok Imagine and GPT Image 2</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:15c13ef3586a08bb</id>
+    <title>CloudFerro Sherlock — free credits</title>
+    <link href="https://cloudferro.com" />
+    <updated>2026-12-27T09:25:00Z</updated>
+    <summary>[ai_api] CloudFerro Sherlock trial — ions CloudFerro Public Cloud locations Deploy across Data Centres in Europe Start Free Trial Create an account and apply for 250€ free credits Storage Storage Block Storage Persistent storage for Virtual Machines Object Storage Scalable, S3-compatible object storage Cloud…</summary>
+  </entry>
+  <entry>
+    <id>urn:promo-radar:offer:c051216b5ee8d667</id>
+    <title>vmrack洛杉矶DC1/DC2补货美国原生/三网优化/三网精品CN2/9929/CMIN2：8.5美元/月，支持支付宝/Paypal</title>
+    <link href="https://www.vpsxxs.com/vmrack20261226/" />
+    <updated>2026-12-30T09:52:23Z</updated>
+    <summary>[vps]  promo_code — vmrack美国洛杉矶DC1、DC2机房补货，这两个机房的配置价格都一样，vmrack目前都是自定义配置，CP [&amp;#8230;]</summary>
+  </entry>
+</feed>
